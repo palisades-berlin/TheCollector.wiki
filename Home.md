@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.15**
+Version synced with `manifest.json`: **1.9.16**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Merged Dependabot `globals` major update (`15.15.0 -> 17.4.0`) after full protected-branch validation.
-- Kept dependency hardening stable on `main` with ESLint 10 toolchain compatibility and deterministic visual gates.
-- Completed post-merge release sync to version `1.9.15` across manifest/package/docs.
-- Preserved strict branch-protection quality gates (quality, integration, stability, performance, e2e smoke, visual parity, CodeQL).
-- Maintained local-only/no-tracking and tier-gating policy documentation with no contract drift.
+- Added production governance baseline in repo: `LICENSE`, `CONTRIBUTING.md`, `.github/CODEOWNERS`, and ADR records (`docs/adr/*`).
+- Hardened security checks with sink-aware static policy validation (`scripts/check-network-sinks.mjs`) in blocking CI.
+- Added automated compliance tests for manifest security constraints and accessibility/isolation HTML contracts.
+- Added runtime hardening coverage gates (`test:coverage:runtime`, `test:coverage:preview-export`) and wired them into CI quality.
+- Tightened popup performance budget from `220ms` to `150ms` and added a release rollback runbook.
 
 ## 2) Core Workflows
 
@@ -101,6 +101,10 @@ Key scripts (repo):
 
 Workflow reference: `docs/dev-workflow.md`
 
+Deep dive:
+- [Governance and Quality Gates](./Governance-and-Quality-Gates)
+- [Security and Compliance](./Security-and-Compliance)
+
 ## 6) Capability Tiers and Gating Rules
 
 Tier model is hierarchical and visibility-based:
@@ -146,6 +150,7 @@ Developer onboarding and release packaging:
 - UI handoff contract: `docs/ui-handoff.md`
 - Permissions/store copy: `docs/chrome-web-store-permissions.md`
 - Changelog discipline: `CHANGELOG.md`
+- Contribution standards: `CONTRIBUTING.md`
 
 ## 10) Glossary / FAQ
 
@@ -153,6 +158,11 @@ Developer onboarding and release packaging:
 - **Handoff node**: Figma node used as active delivery authority.
 - **Hide-only gating**: gated features are not shown at all for lower tiers.
 - **Local-only**: feature paths must not call external hosts.
+
+## 11) Wiki Subpages
+
+- [Governance and Quality Gates](./Governance-and-Quality-Gates)
+- [Security and Compliance](./Security-and-Compliance)
 
 ---
 
@@ -165,6 +175,8 @@ Developer onboarding and release packaging:
 | UX/UI source of truth + Figma mapping | `docs/ui-handoff.md` |
 | QA findings + calibration context | `docs/ui-qa-audit.md` |
 | Quality/release workflow and CI policy | `docs/dev-workflow.md` |
+| Governance standards and contribution policy | `CONTRIBUTING.md`, `.github/CODEOWNERS`, `docs/adr/*` |
+| Security and compliance controls | `scripts/check-security-policies.mjs`, `scripts/check-network-sinks.mjs`, `scripts/check-manifest-permissions.mjs` |
 | 2.0 strategy and execution roadmap | `docs/thecollector-2.0-90-day-roadmap.md` |
 | Permission rationale for store submission | `docs/chrome-web-store-permissions.md` |
 
