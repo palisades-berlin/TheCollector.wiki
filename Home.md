@@ -16,6 +16,15 @@ Core product principles:
 
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
+## Top Changes (Latest Push)
+
+- Enabled GitHub vulnerability alerts and automated security fixes.
+- Enabled private vulnerability reporting for coordinated disclosure.
+- Enabled Dependabot security updates in repository security settings.
+- Added `.github/dependabot.yml` for weekly npm dependency update checks.
+- Added `.github/workflows/codeql.yml` for code scanning on push/PR and weekly schedule.
+
+
 ## 2) Core Workflows
 
 ### Capture
