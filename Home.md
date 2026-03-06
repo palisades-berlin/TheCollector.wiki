@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.10**
+Version synced with `manifest.json`: **1.9.11**
 
 ## 1) Product Overview
 
