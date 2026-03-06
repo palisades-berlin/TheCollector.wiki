@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.17**
+Version synced with `manifest.json`: **1.9.33**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Merged repo-structure hygiene pass via PR #6 and synced release metadata to `1.9.17`.
-- Added repo-hygiene CI guard to block tracked generated artifacts and `.DS_Store` drift.
-- Moved local icon utility into `tools/icons/create_icons.py` and documented `tools/` usage.
-- Normalized root ignore policy for generated artifact paths (`coverage/`, `dist/`, `output/`, `tmp/`, `test-results/`, `artifacts/`).
-- Updated workflow docs to reflect current branch-protection and quality-gate policy.
+- Delivered Pro roadmap v1 slices: Smart Save Profiles, Smart Revisit Nudges, Bulk Actions v1, Weekly Value Report v1, and Capture Queue v1.
+- Hardened Capture Queue runtime and completion lifecycle in service worker so queue state clears reliably even if popup closes.
+- Added queue completion UX: service worker opens History automatically and provides queue summary feedback.
+- Finalized hierarchical tier gating (`Basic`/`Pro`/`Ultra`) with hide-only visibility and local-only/no-tracking guardrails.
+- Enforced strict release validation workflow including visual, stability, and performance gates.
 
 ## 2) Core Workflows
 
@@ -31,6 +31,7 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 - Background orchestrates capture tiles and retries
 - Offscreen context stitches image
 - Preview supports edit + export (PNG/JPG/PDF)
+- Pro queue mode supports current/window batch capture; completion opens History with summary.
 
 ### URLs
 - Add current tab / all tabs
@@ -141,6 +142,13 @@ Constraints locked:
 - Local-only, no-tracking
 - Pro/Ultra capability gating for roadmap tracks
 - Not all roadmap items are guaranteed to ship on original timing
+
+Persisted progress baseline:
+- Smart Save Profiles v1 groundwork delivered (`1.9.18`, naming update `1.9.19`)
+- Smart Revisit Nudges v1 delivered (`1.9.20`)
+- Bulk Actions v1 slice delivered (`1.9.23`)
+- Weekly Value Report v1 slice delivered (`1.9.24`)
+- Capture Queue v1 slice + hardening delivered (`1.9.28` through `1.9.33`)
 
 ## 9) Contribution and Release Workflow
 
