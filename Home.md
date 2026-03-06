@@ -18,7 +18,7 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Production hardening change set is staged in PR #5 (`codex/production-readiness-hardening`) with all required checks green.
+- Production hardening change set merged via PR #5 and released as `v1.9.16`.
 - Adds governance baseline in repo: `LICENSE`, `CONTRIBUTING.md`, `.github/CODEOWNERS`, and ADR records (`docs/adr/*`).
 - Adds sink-aware static security policy validation (`scripts/check-network-sinks.mjs`) in blocking CI.
 - Adds automated manifest security and accessibility/isolation contract tests.
