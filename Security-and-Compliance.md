@@ -1,7 +1,7 @@
 # Security and Compliance
 
 Last updated: 2026-03-06  
-Version reference: **1.9.16**
+Version reference: **1.9.17**
 
 ## Security Posture Summary
 

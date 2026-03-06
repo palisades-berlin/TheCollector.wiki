@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.16**
+Version synced with `manifest.json`: **1.9.17**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Production hardening change set merged via PR #5 and released as `v1.9.16`.
-- Adds governance baseline in repo: `LICENSE`, `CONTRIBUTING.md`, `.github/CODEOWNERS`, and ADR records (`docs/adr/*`).
-- Adds sink-aware static security policy validation (`scripts/check-network-sinks.mjs`) in blocking CI.
-- Adds automated manifest security and accessibility/isolation contract tests.
-- Adds runtime hardening coverage gates and tightens popup performance budget to `150ms`.
+- Merged repo-structure hygiene pass via PR #6 and synced release metadata to `1.9.17`.
+- Added repo-hygiene CI guard to block tracked generated artifacts and `.DS_Store` drift.
+- Moved local icon utility into `tools/icons/create_icons.py` and documented `tools/` usage.
+- Normalized root ignore policy for generated artifact paths (`coverage/`, `dist/`, `output/`, `tmp/`, `test-results/`, `artifacts/`).
+- Updated workflow docs to reflect current branch-protection and quality-gate policy.
 
 ## 2) Core Workflows
 
