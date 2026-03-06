@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added production governance baseline in repo: `LICENSE`, `CONTRIBUTING.md`, `.github/CODEOWNERS`, and ADR records (`docs/adr/*`).
-- Hardened security checks with sink-aware static policy validation (`scripts/check-network-sinks.mjs`) in blocking CI.
-- Added automated compliance tests for manifest security constraints and accessibility/isolation HTML contracts.
-- Added runtime hardening coverage gates (`test:coverage:runtime`, `test:coverage:preview-export`) and wired them into CI quality.
-- Tightened popup performance budget from `220ms` to `150ms` and added a release rollback runbook.
+- Production hardening change set is staged in PR #5 (`codex/production-readiness-hardening`) with all required checks green.
+- Adds governance baseline in repo: `LICENSE`, `CONTRIBUTING.md`, `.github/CODEOWNERS`, and ADR records (`docs/adr/*`).
+- Adds sink-aware static security policy validation (`scripts/check-network-sinks.mjs`) in blocking CI.
+- Adds automated manifest security and accessibility/isolation contract tests.
+- Adds runtime hardening coverage gates and tightens popup performance budget to `150ms`.
 
 ## 2) Core Workflows
 
