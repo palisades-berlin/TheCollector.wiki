@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.14**
+Version synced with `manifest.json`: **1.9.15**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Merged Dependabot `c8` and `eslint` upgrade PRs safely through protected-branch gates.
-- Finalized visual-parity stabilization for history snapshots, including `history-loading` CI variance handling.
-- Rebased ESLint 10 dependency update on latest `main` and aligned `@eslint/js` compatibility.
-- Synced version pointers across manifest/package/docs to `1.9.14`.
-- Preserved all strict quality gates (quality, integration, stability, performance, visual parity, CodeQL).
+- Merged Dependabot `globals` major update (`15.15.0 -> 17.4.0`) after full protected-branch validation.
+- Kept dependency hardening stable on `main` with ESLint 10 toolchain compatibility and deterministic visual gates.
+- Completed post-merge release sync to version `1.9.15` across manifest/package/docs.
+- Preserved strict branch-protection quality gates (quality, integration, stability, performance, e2e smoke, visual parity, CodeQL).
+- Maintained local-only/no-tracking and tier-gating policy documentation with no contract drift.
 
 ## 2) Core Workflows
 
