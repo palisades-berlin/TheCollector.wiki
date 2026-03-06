@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.11**
+Version synced with `manifest.json`: **1.9.14**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Stabilized protected-branch gate compatibility for dependency PRs.
-- Added `eslint.config.js` (flat config) so ESLint 10 can run without migration failure.
-- Increased branch coverage to pass the 85% threshold by expanding history-utils branch tests.
-- Made history visual parity state deterministic to remove CI snapshot flake.
-- Refreshed affected history visual baselines and synced release version to 1.9.11.
+- Merged Dependabot `c8` and `eslint` upgrade PRs safely through protected-branch gates.
+- Finalized visual-parity stabilization for history snapshots, including `history-loading` CI variance handling.
+- Rebased ESLint 10 dependency update on latest `main` and aligned `@eslint/js` compatibility.
+- Synced version pointers across manifest/package/docs to `1.9.14`.
+- Preserved all strict quality gates (quality, integration, stability, performance, visual parity, CodeQL).
 
 ## 2) Core Workflows
 
