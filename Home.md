@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-06  
-Version synced with `manifest.json`: **1.9.33**
+Last updated: 2026-03-09  
+Version synced with `manifest.json`: **1.9.34**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Delivered Pro roadmap v1 slices: Smart Save Profiles, Smart Revisit Nudges, Bulk Actions v1, Weekly Value Report v1, and Capture Queue v1.
-- Hardened Capture Queue runtime and completion lifecycle in service worker so queue state clears reliably even if popup closes.
-- Added queue completion UX: service worker opens History automatically and provides queue summary feedback.
-- Finalized hierarchical tier gating (`Basic`/`Pro`/`Ultra`) with hide-only visibility and local-only/no-tracking guardrails.
-- Enforced strict release validation workflow including visual, stability, and performance gates.
+- Added premium roadmap-product guardrails to enforce outcome-gated delivery, phase exit criteria, and v1→v2 promotion standards.
+- Published `v1.9.34` release with synchronized ruleset/roadmap quality policy updates.
+- Delivered and hardened Pro roadmap v1 slices (profiles, nudges, bulk actions, weekly value, queue completion lifecycle).
+- Maintained strict release validation gates (visual parity, stability soak, performance budget, lint, unit, integration).
+- Kept local-only/no-tracking and tier-gating policy (`Basic`/`Pro`/`Ultra`, hide-only visibility) as active guardrails.
 
 ## 2) Core Workflows
 
