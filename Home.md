@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-09  
-Version synced with `manifest.json`: **1.9.34**
+Version synced with `manifest.json`: **1.9.35**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added premium roadmap-product guardrails to enforce outcome-gated delivery, phase exit criteria, and v1→v2 promotion standards.
-- Published `v1.9.34` release with synchronized ruleset/roadmap quality policy updates.
-- Delivered and hardened Pro roadmap v1 slices (profiles, nudges, bulk actions, weekly value, queue completion lifecycle).
-- Maintained strict release validation gates (visual parity, stability soak, performance budget, lint, unit, integration).
-- Kept local-only/no-tracking and tier-gating policy (`Basic`/`Pro`/`Ultra`, hide-only visibility) as active guardrails.
+- Published `v1.9.35` with attached release ZIP asset (`the-collector-v1.9.35.zip`).
+- Added release automation workflow to attach generated extension ZIP on published GitHub releases.
+- Added docs policy gate (`test:docs-policy`) and wired it into CI quality checks.
+- Added visual exception register and tightened History visual tolerance budget from `400` to `300` as tracked temporary exceptions.
+- Increased runtime coverage gate incrementally (`lines/statements: 18`, `branches: 15`) without changing business logic behavior.
 
 ## 2) Core Workflows
 
@@ -84,21 +84,26 @@ Implementation contract:
 
 CI quality model (blocking):
 - Lint + unit tests
+- Docs policy checks (README Top Changes contract)
 - Coverage thresholds
 - Security policy checks + manifest permission checks + `npm audit`
 - Integration tests (cross-context message flow)
 - Stability tests (concurrency/soak)
 - Performance gate (popup readiness budget)
 - UX/UI calibration gate (Figma contract + visual parity snapshots)
+- Release packaging gate + release ZIP artifact upload automation
 
 Key scripts (repo):
 - `npm run test:unit`
+- `npm run test:docs-policy`
 - `npm run test:coverage`
 - `npm run test:integration`
 - `npm run test:security-policy`
 - `npm run test:stability`
 - `npm run test:performance`
 - `npm run test:ui-calibration`
+- `./scripts/package-release.sh`
+- `./scripts/publish-release-with-asset.sh`
 
 Workflow reference: `docs/dev-workflow.md`
 
