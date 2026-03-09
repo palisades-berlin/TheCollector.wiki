@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-09  
-Version synced with `manifest.json`: **1.9.35**
+Version synced with `manifest.json`: **1.9.38**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Published `v1.9.35` with attached release ZIP asset (`the-collector-v1.9.35.zip`).
-- Added release automation workflow to attach generated extension ZIP on published GitHub releases.
-- Added docs policy gate (`test:docs-policy`) and wired it into CI quality checks.
-- Added visual exception register and tightened History visual tolerance budget from `400` to `300` as tracked temporary exceptions.
-- Increased runtime coverage gate incrementally (`lines/statements: 18`, `branches: 15`) without changing business logic behavior.
+- Finalized Smart Save Profiles v1 across Popup, Settings, and History with canonical profile payload handling.
+- Added focused unit coverage for popup profile payload behavior and profile canonicalization edge cases.
+- Consolidated end-user help into one guide and synchronized Settings `Help & FAQ` with the new wording and flows.
+- Added URL Collector 2.0 planning track (30-day + 90-day) to roadmap and aligned QA/docs scope.
+- Published `v1.9.38` with release ZIP asset (`the-collector-v1.9.38.zip`).
 
 ## 2) Core Workflows
 
@@ -149,7 +149,7 @@ Constraints locked:
 - Not all roadmap items are guaranteed to ship on original timing
 
 Persisted progress baseline:
-- Smart Save Profiles v1 groundwork delivered (`1.9.18`, naming update `1.9.19`)
+- Smart Save Profiles v1 completed (`1.9.18` through `1.9.38`)
 - Smart Revisit Nudges v1 delivered (`1.9.20`)
 - Bulk Actions v1 slice delivered (`1.9.23`)
 - Weekly Value Report v1 slice delivered (`1.9.24`)
