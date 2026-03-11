@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-11  
-Version synced with `manifest.json`: **1.9.39**
+Last updated: 2026-03-11
+Version synced with `manifest.json`: **1.9.40**
 
 ## 1) Product Overview
 
@@ -18,7 +18,9 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Housekeeping: updated README Top Changes and roadmap baseline version to `1.9.39`.
+- Added Help Documentation Rules (Rule 1/2/3): help files must only describe implemented features; `npm run test:docs-policy` now enforces a freshness gate.
+- Removed unshipped features from `docs/help-user-guide.md` and Settings Help & FAQ: Commands/Cmd+K, Omnibox Actions, Saved URL Views, URL Tags, URL Notes.
+- Version bumped to `1.9.40`.
 
 ## 2) Core Workflows
 
@@ -80,7 +82,7 @@ Implementation contract:
 
 CI quality model (blocking):
 - Lint + unit tests
-- Docs policy checks (README Top Changes contract)
+- Docs policy checks (README Top Changes contract + help-doc freshness gate)
 - Coverage thresholds
 - Security policy checks + manifest permission checks + `npm audit`
 - Integration tests (cross-context message flow)
