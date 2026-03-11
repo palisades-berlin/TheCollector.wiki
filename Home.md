@@ -18,8 +18,7 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Extended multi-machine workflow in `CONTRIBUTING.md` to cover 2–3 machines; GitHub private repo is the single point of truth for all tracked files.
-- Removed dead `CLAUDE.md` gitignore entry (file was already tracked).
+- Housekeeping: updated README Top Changes and roadmap baseline version to `1.9.39`.
 
 ## 2) Core Workflows
 
