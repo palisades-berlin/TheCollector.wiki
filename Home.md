@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-11
-Version synced with `manifest.json`: **1.9.40**
+Version synced with `manifest.json`: **1.9.41**
 
 ## 1) Product Overview
 
@@ -18,9 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added Help Documentation Rules (Rule 1/2/3): help files must only describe implemented features; `npm run test:docs-policy` now enforces a freshness gate.
-- Removed unshipped features from `docs/help-user-guide.md` and Settings Help & FAQ: Commands/Cmd+K, Omnibox Actions, Saved URL Views, URL Tags, URL Notes.
-- Version bumped to `1.9.40`.
+- Smart Revisit Nudges now proactive: service worker evaluates nudge every 4 hours via `chrome.alarms` and sets extension badge `!` when a revisit is due.
+- Added `"alarms"` permission to manifest for periodic nudge check.
+- Popup clears the badge on open after the nudge UI is evaluated.
+- Version bumped to `1.9.41`.
 
 ## 2) Core Workflows
 
