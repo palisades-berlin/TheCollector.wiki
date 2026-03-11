@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-09  
-Version synced with `manifest.json`: **1.9.38**
+Last updated: 2026-03-11  
+Version synced with `manifest.json`: **1.9.39**
 
 ## 1) Product Overview
 
@@ -18,11 +18,8 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Finalized Smart Save Profiles v1 across Popup, Settings, and History with canonical profile payload handling.
-- Added focused unit coverage for popup profile payload behavior and profile canonicalization edge cases.
-- Consolidated end-user help into one guide and synchronized Settings `Help & FAQ` with the new wording and flows.
-- Added URL Collector 2.0 planning track (30-day + 90-day) to roadmap and aligned QA/docs scope.
-- Published `v1.9.38` with release ZIP asset (`the-collector-v1.9.38.zip`).
+- Extended multi-machine workflow in `CONTRIBUTING.md` to cover 2–3 machines; GitHub private repo is the single point of truth for all tracked files.
+- Removed dead `CLAUDE.md` gitignore entry (file was already tracked).
 
 ## 2) Core Workflows
 
