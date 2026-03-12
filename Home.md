@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.64**
+Version synced with `manifest.json`: **1.9.65**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Stabilized CI parity for URL Library desktop and narrow snapshots with measured temporary tolerances.
-- Added `urls-library-desktop.png` and `urls-library-narrow.png` exception tracking to visual exception register and todo reduction pass.
-- Kept URL Library desktop + narrow visual coverage active in parity suite.
+- Reduced URL Library desktop and narrow snapshot tolerances from `600` to `400` (evidence-driven reduction).
+- Synchronized updated tolerance values in visual exception register and todo reduction tracking.
+- Kept URL Library desktop + narrow visual coverage active and passing in parity suite.
 - Preserved Sprint 2C closure and ADR 0011/0012 decisions.
-- Release baseline is now `1.9.64`.
+- Release baseline is now `1.9.65`.
 
 ## 2) Core Workflows
 
