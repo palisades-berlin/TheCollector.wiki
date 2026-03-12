@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.60**
+Version synced with `manifest.json`: **1.9.61**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Promoted URL Change Log as a first-class URL Library sub-surface.
-- Added explicit `Back to URL List` control and keyboard `Esc` return flow.
-- Implemented focus-return contract to the control that opened Change Log.
-- Preserved existing Change Log restore/copy/TXT/CSV behavior.
-- Release baseline is now `1.9.60`.
+- Aligned popup URL operation microcopy to `Change Log` terminology.
+- Renamed popup URL change-log DOM/data handles from legacy `history` naming to `change-log`.
+- Updated popup change-log export filenames to `urls-change-log.txt` and `urls-change-log.csv`.
+- Preserved backward-compatible aliases for legacy popup history call sites during transition.
+- Release baseline is now `1.9.61`.
 
 ## 2) Core Workflows
 
