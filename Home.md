@@ -18,11 +18,9 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added Design System 2.0 semantic token foundation in `src/shared/ui.css` (`--sc-color-surface-*`, `--sc-color-brand-*`, `--sc-motion-*`, `--sc-elevation-*`, `--sc-radius-*`, `--sc-density-*`).
-- Mapped existing shared `--sc-*` tokens to semantic tiers for migration-safe backward compatibility.
-- Kept current interaction and IA behavior stable while preparing incremental surface migration.
-- Synced roadmap release baseline and changelog to `1.9.44`.
-- Version bumped to `1.9.44`.
+- Verified GitHub CodeQL end-to-end upload path with `CODEQL_UPLOAD_RESULTS=true`; code scanning results now upload successfully.
+- Closed the operational follow-up for Code Scanning enablement and removed the completed item from `docs/todo-list.md`.
+- Release/version baseline remains `1.9.44`.
 
 ## 2) Core Workflows
 
