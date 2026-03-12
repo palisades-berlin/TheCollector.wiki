@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.50**
+Version synced with `manifest.json`: **1.9.51**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Shipped URL Tags v1 (Pro/Ultra) in popup URL rows: suggestion chips, free-text add/remove, and max-10 tag enforcement.
-- Added URL tag filtering that composes with Saved URL Views (`All`, `Starred`, `Today`, `By Domain`) without changing core Basic URL flow.
-- Added repository/state support for persistent URL tags (`setUrlRecordTags`) with migration-safe handling for legacy URL records.
-- Recalibrated visual baselines and reduced temporary history snapshot tolerances from `300` to `220`; visual parity suite is green.
-- Stabilized visual parity CI with deterministic fonts, normalized Chromium renderer flags, and measured CI bridging tolerances; release baseline is now `1.9.50`.
+- Shipped URL Library Sprint 2A scaffold as a new full-tab surface with Saved Views and Change Log.
+- Re-scoped popup URLs tab to quick-capture + recent list with direct URL Library entry points.
+- Updated full-tab primary nav to Screenshots 00b7 URLs 00b7 Settings and aligned naming to Screenshots for capture history surface.
+- Added `url_bulk_actions` Pro capability gate and expanded capability test coverage.
+- Synchronized help/FAQ and roadmap wording to the URL Library-first surface model.
 
 ## 2) Core Workflows
 
