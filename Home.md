@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.43**
+Version synced with `manifest.json`: **1.9.44**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Shipped Ultra omnibox actions (`tc research`, `tc star`, `tc queue`) with capability gating and integration coverage.
-- Synced omnibox behavior across end-user help and Settings Help & FAQ.
-- Added release-process attestation gate: release notes must include `manual-smoke: pass`.
-- Hardened release publish script to require `MANUAL_SMOKE_ATTEST=pass` and release-note attestation.
-- Version bumped to `1.9.43`.
+- Added Design System 2.0 semantic token foundation in `src/shared/ui.css` (`--sc-color-surface-*`, `--sc-color-brand-*`, `--sc-motion-*`, `--sc-elevation-*`, `--sc-radius-*`, `--sc-density-*`).
+- Mapped existing shared `--sc-*` tokens to semantic tiers for migration-safe backward compatibility.
+- Kept current interaction and IA behavior stable while preparing incremental surface migration.
+- Synced roadmap release baseline and changelog to `1.9.44`.
+- Version bumped to `1.9.44`.
 
 ## 2) Core Workflows
 
