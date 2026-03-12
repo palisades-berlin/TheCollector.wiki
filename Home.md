@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.51**
+Version synced with `manifest.json`: **1.9.52**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Shipped URL Library Sprint 2A scaffold as a new full-tab surface with Saved Views and Change Log.
-- Re-scoped popup URLs tab to quick-capture + recent list with direct URL Library entry points.
-- Updated full-tab primary nav to Screenshots 00b7 URLs 00b7 Settings and aligned naming to Screenshots for capture history surface.
-- Added `url_bulk_actions` Pro capability gate and expanded capability test coverage.
-- Synchronized help/FAQ and roadmap wording to the URL Library-first surface model.
+- Raised measured visual-parity CI tolerances for popup capture, history default, and preview edit-mode snapshots to match macOS runner drift.
+- Updated visual exception register and todo follow-ups with current tolerance values and reduction trajectory.
+- Kept default visual gate intact while applying only snapshot-specific temporary exceptions.
+- Verified UI calibration gate locally after tolerance updates.
+- Release baseline is now `1.9.52`.
 
 ## 2) Core Workflows
 
