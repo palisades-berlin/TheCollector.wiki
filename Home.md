@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.65**
+Version synced with `manifest.json`: **1.9.66**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Reduced URL Library desktop and narrow snapshot tolerances from `600` to `400` (evidence-driven reduction).
-- Synchronized updated tolerance values in visual exception register and todo reduction tracking.
-- Kept URL Library desktop + narrow visual coverage active and passing in parity suite.
-- Preserved Sprint 2C closure and ADR 0011/0012 decisions.
-- Release baseline is now `1.9.65`.
+- Closed URL Library plan gaps `B-01..B-03` with current-path status updates and closure tracking.
+- Added URL metadata deletion contract coverage (`removeUrlMetadata` behavior on URL remove).
+- Added URL Library Change Log accessibility/focus-return contract test coverage.
+- Synced end-user help parity across `docs/help-user-guide.md` and Settings `Help & FAQ`.
+- Baseline advanced to `1.9.66`.
 
 ## 2) Core Workflows
 
