@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.55**
+Version synced with `manifest.json`: **1.9.56**
 
 ## 1) Product Overview
 
@@ -19,10 +19,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 ## Top Changes (Latest Push)
 
 - Applied measured CI visual parity tolerance adjustments for unstable macOS runner snapshots.
-- Added temporary snapshot tolerances for `popup-error-state` and `history-loading`.
+- Added temporary snapshot tolerances for `popup-success-state` and `history-modal-open`.
 - Synchronized visual exception tracking and active reduction tasks in project docs.
 - Formatted CI-flagged source/docs files to satisfy quality `format:check`.
-- Release baseline is now `1.9.55`.
+- Release baseline is now `1.9.56`.
 
 ## 2) Core Workflows
 
