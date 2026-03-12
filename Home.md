@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.44**
+Version synced with `manifest.json`: **1.9.45**
 
 ## 1) Product Overview
 
@@ -18,9 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Verified GitHub CodeQL end-to-end upload path with `CODEQL_UPLOAD_RESULTS=true`; code scanning results now upload successfully.
-- Closed the operational follow-up for Code Scanning enablement and removed the completed item from `docs/todo-list.md`.
-- Release/version baseline remains `1.9.44`.
+- Completed v2.0 Sprint 1 token-consumption migration across popup/history/preview/options by replacing remaining raw color/alpha/timing literals with shared semantic tokens.
+- Expanded shared token aliases in `src/shared/ui.css` for on-brand alpha states, overlay scrim, emphasis tints, skeleton stripe states, and elevation variants used by existing components.
+- Preserved interaction and IA scope (no redesign) while hardening Design System 2.0 visual consistency and parity contracts.
+- Release/version baseline updated to `1.9.45`.
 
 ## 2) Core Workflows
 
