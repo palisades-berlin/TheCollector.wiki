@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.66**
+Version synced with `manifest.json`: **1.9.68**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Closed URL Library plan gaps `B-01..B-03` with current-path status updates and closure tracking.
-- Added URL metadata deletion contract coverage (`removeUrlMetadata` behavior on URL remove).
-- Added URL Library Change Log accessibility/focus-return contract test coverage.
-- Synced end-user help parity across `docs/help-user-guide.md` and Settings `Help & FAQ`.
-- Baseline advanced to `1.9.66`.
+- Added canonical vulnerability disclosure policy (`SECURITY.md`) and linked it from README + CONTRIBUTING.
+- Added README trust badges (CI, coverage gate, MIT license) and clarified permission rationale for `contextMenus` + `alarms`.
+- Added shared JSDoc typedef baseline (`src/shared/types.js`) and applied references across service-worker, URL repo, and URL state boundaries.
+- Added unit guard test for gap-remediation contracts to prevent doc/security/typing drift in future cycles.
+- Baseline advanced to `1.9.68`.
 
 ## 2) Core Workflows
 
