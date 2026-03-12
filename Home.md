@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.59**
+Version synced with `manifest.json`: **1.9.60**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Shipped URL Library bulk row actions (Pro/Ultra): copy, open, TXT/CSV export, and delete.
-- Added row-selection workflow with `Select Visible` and selection-aware action state.
-- Kept popup URLs quick-capture-only while moving bulk operations to URL Library.
-- Updated help/docs surfaces and roadmap status for Sprint 2B-03 shipment.
-- Release baseline is now `1.9.59`.
+- Promoted URL Change Log as a first-class URL Library sub-surface.
+- Added explicit `Back to URL List` control and keyboard `Esc` return flow.
+- Implemented focus-return contract to the control that opened Change Log.
+- Preserved existing Change Log restore/copy/TXT/CSV behavior.
+- Release baseline is now `1.9.60`.
 
 ## 2) Core Workflows
 
