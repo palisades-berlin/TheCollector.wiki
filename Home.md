@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.58**
+Version synced with `manifest.json`: **1.9.59**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Shipped URL Notes v1 on URL Library rows (expand inline, save/clear, max 140 chars).
-- Added `url_notes` Pro capability gate and aligned capability/unit tests.
-- Activated URL note persistence in shared URL metadata repository flow.
-- Updated help/docs policy surfaces and removed URL Notes from unshipped-phrase checks.
-- Release baseline is now `1.9.58`.
+- Shipped URL Library bulk row actions (Pro/Ultra): copy, open, TXT/CSV export, and delete.
+- Added row-selection workflow with `Select Visible` and selection-aware action state.
+- Kept popup URLs quick-capture-only while moving bulk operations to URL Library.
+- Updated help/docs surfaces and roadmap status for Sprint 2B-03 shipment.
+- Release baseline is now `1.9.59`.
 
 ## 2) Core Workflows
 
