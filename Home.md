@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.57**
+Version synced with `manifest.json`: **1.9.58**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Applied evidence-driven tolerance reductions for high-risk visual snapshots.
-- Reduced thresholds for `shared-primitives-matrix`, `preview-edit-mode`, and `preview-toolbar-wrap`.
-- Kept `preview-error` tolerance unchanged with explicit CI peak rationale.
-- Closed URL Library Sprint 2A follow-up docs and linked DS2.0 gate evidence in roadmap notes.
-- Release baseline is now `1.9.57`.
+- Shipped URL Notes v1 on URL Library rows (expand inline, save/clear, max 140 chars).
+- Added `url_notes` Pro capability gate and aligned capability/unit tests.
+- Activated URL note persistence in shared URL metadata repository flow.
+- Updated help/docs policy surfaces and removed URL Notes from unshipped-phrase checks.
+- Release baseline is now `1.9.58`.
 
 ## 2) Core Workflows
 
