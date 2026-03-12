@@ -18,10 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added URL Collector v2 foundation schema for URL metadata (`starred`, `createdAt`, `updatedAt`, `tags`, `note`) with backward-compatible migration from legacy string-only lists.
-- Implemented popup Saved URL Views slice (Pro/Ultra): `All`, `Starred`, `Today`, and `By Domain`, including persisted star toggles and registered-domain grouping.
-- Added capability gating key `saved_url_views` (Pro tier) and expanded test coverage for domain normalization, metadata migration, and star persistence.
-- Release/version baseline updated to `1.9.46`.
+- Centralized open operational follow-ups in `docs/todo-list.md` as the single tracker for housekeeping and drift work.
+- Updated `docs/ui-qa-audit.md` to reference `docs/todo-list.md` for active parity follow-up tracking.
+- Updated `docs/visual-exception-register.md` to point temporary tolerance-reduction tasks to `docs/todo-list.md`.
+- Version baseline remains `1.9.46`.
 
 ## 2) Core Workflows
 
