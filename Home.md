@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.45**
+Version synced with `manifest.json`: **1.9.46**
 
 ## 1) Product Overview
 
@@ -18,10 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Completed v2.0 Sprint 1 token-consumption migration across popup/history/preview/options by replacing remaining raw color/alpha/timing literals with shared semantic tokens.
-- Expanded shared token aliases in `src/shared/ui.css` for on-brand alpha states, overlay scrim, emphasis tints, skeleton stripe states, and elevation variants used by existing components.
-- Preserved interaction and IA scope (no redesign) while hardening Design System 2.0 visual consistency and parity contracts.
-- Release/version baseline updated to `1.9.45`.
+- Added URL Collector v2 foundation schema for URL metadata (`starred`, `createdAt`, `updatedAt`, `tags`, `note`) with backward-compatible migration from legacy string-only lists.
+- Implemented popup Saved URL Views slice (Pro/Ultra): `All`, `Starred`, `Today`, and `By Domain`, including persisted star toggles and registered-domain grouping.
+- Added capability gating key `saved_url_views` (Pro tier) and expanded test coverage for domain normalization, metadata migration, and star persistence.
+- Release/version baseline updated to `1.9.46`.
 
 ## 2) Core Workflows
 
