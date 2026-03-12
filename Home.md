@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-11
-Version synced with `manifest.json`: **1.9.41**
+Last updated: 2026-03-12
+Version synced with `manifest.json`: **1.9.42**
 
 ## 1) Product Overview
 
@@ -18,10 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Smart Revisit Nudges now proactive: service worker evaluates nudge every 4 hours via `chrome.alarms` and sets extension badge `!` when a revisit is due.
-- Added `"alarms"` permission to manifest for periodic nudge check.
-- Popup clears the badge on open after the nudge UI is evaluated.
-- Version bumped to `1.9.41`.
+- Roadmap/capability parity: Ultra registry now includes `omnibox_actions`, `admin_config_profile`, `capture_diff_monitoring`, and `smart_url_collections`.
+- Removed stale capability key `cross_browser_core` from shared tier mapping.
+- Expanded roadmap guardrail coverage for feature fetch policy paths (tier denial, local-only URL guard, and tracking payload rejection).
+- Corrected architecture mapping to current `src/background/*` runtime modules.
+- Version bumped to `1.9.42`.
 
 ## 2) Core Workflows
 
