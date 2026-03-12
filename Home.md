@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.52**
+Version synced with `manifest.json`: **1.9.53**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Raised measured visual-parity CI tolerances for popup capture, history default, and preview edit-mode snapshots to match macOS runner drift.
-- Updated visual exception register and todo follow-ups with current tolerance values and reduction trajectory.
-- Kept default visual gate intact while applying only snapshot-specific temporary exceptions.
-- Verified UI calibration gate locally after tolerance updates.
-- Release baseline is now `1.9.52`.
+- Added URL tag editing directly in URL Library rows (suggestions, free-text add, remove, max-10 enforcement).
+- Gated URL tag controls and tag filter visibility by `url_tags` capability (Basic hidden, Pro/Ultra visible).
+- Kept popup URL tab quick-capture-focused with URL Library as the organization surface.
+- Maintained full-tab nav model: Screenshots 00b7 URLs 00b7 Settings.
+- Release baseline is now `1.9.53`.
 
 ## 2) Core Workflows
 
