@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.62**
+Version synced with `manifest.json`: **1.9.63**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Retired legacy popup URL panel-swap implementation; URL Change Log remains on URL Library.
-- Hardened URL Library responsive layout (header + filter row) and added visual parity coverage.
-- Added URL Library desktop and narrow visual snapshots to catch future layout regressions in CI.
-- Added ADR 0011 and ADR 0012 to formalize canonical URL surface and naming/navigation semantics.
-- Release baseline is now `1.9.62`.
+- Stabilized CI parity for URL Library desktop snapshot with measured temporary tolerance.
+- Added `urls-library-desktop.png` exception tracking to visual exception register and todo reduction pass.
+- Kept URL Library desktop + narrow visual coverage active in parity suite.
+- Preserved Sprint 2C closure and ADR 0011/0012 decisions.
+- Release baseline is now `1.9.63`.
 
 ## 2) Core Workflows
 
