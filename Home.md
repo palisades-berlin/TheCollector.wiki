@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.47**
+Version synced with `manifest.json`: **1.9.48**
 
 ## 1) Product Overview
 
@@ -22,7 +22,7 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 - Added URL tag filtering that composes with Saved URL Views (`All`, `Starred`, `Today`, `By Domain`) without changing core Basic URL flow.
 - Added repository/state support for persistent URL tags (`setUrlRecordTags`) with migration-safe handling for legacy URL records.
 - Recalibrated visual baselines and reduced temporary history snapshot tolerances from `300` to `220`; visual parity suite is green.
-- Release/version baseline updated to `1.9.47`.
+- Stabilized visual parity CI by forcing a deterministic screenshot font stack; release baseline is now `1.9.48`.
 
 ## 2) Core Workflows
 
