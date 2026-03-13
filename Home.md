@@ -18,10 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Completed docs housekeeping pass across maintainer and workflow guidance (`AGENTS.md`, `CLAUDE.md`, `SESSION.md`, `WORKFLOW.md`).
-- Added cross-machine workflow and handoff references for multi-device development continuity.
-- Added a design overhaul master planning package (`docs/design-overhaul-master-plan-2026-03-13.md`) with supporting visual-system/audit docs.
-- Updated roadmap and handoff architecture docs to align with current design uplift direction.
+- Updated `SESSION.md` handoff state with verified blocker closure for BF-01 through BF-04 (naming, Change Log escape/focus return, metadata cleanup, Pro bulk-actions gate).
+- Captured executable verification evidence in session notes (targeted capability/url-repo/change-log tests all passing).
+- Prepared clean handoff for next session: Phase 0 Figma rebuild can start with no active technical blocker.
+- Preserved cross-machine continuity and session-state discipline before push.
 - Maintained release version at `1.9.86` (docs-only push; no version bump).
 
 ## 2) Core Workflows
