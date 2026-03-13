@@ -18,13 +18,14 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Synchronized release baseline to `1.9.86`.
-- Added premium History Domain combobox filtering:
-  - dropdown shows captured domains with per-domain screenshot counts,
-  - supports keyboard selection (`ArrowUp/ArrowDown` + `Enter`) and click selection.
-- Domain suggestion selection now applies exact-domain filtering to the screenshot card grid.
-- Added clear icon behavior to reset History domain filter quickly without resetting other filters.
-- Synced help/QA docs and visual baseline for the updated History filter UX.
+- Finalized screenshot storage guardrails with explicit retention policy:
+  - added/registered ADR `0013` for oldest-first auto-purge and storage safety behavior.
+- Hardened screenshot persistence internals:
+  - screenshot metadata and storage policy paths were aligned across shared constants/settings/types and screenshot repository flow.
+- Improved thumbnail reliability and test coverage:
+  - added dedicated thumbnail behavior tests and updated History thumbnail pipeline helpers.
+- Synced architecture/UI handoff/docs policy references to the current storage/thumbnail baseline.
+- Maintained release version at `1.9.86` (no version bump in this push).
 
 ## 2) Core Workflows
 
