@@ -18,10 +18,8 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Updated `SESSION.md` handoff state with verified blocker closure for BF-01 through BF-04 (naming, Change Log escape/focus return, metadata cleanup, Pro bulk-actions gate).
-- Captured executable verification evidence in session notes (targeted capability/url-repo/change-log tests all passing).
-- Prepared clean handoff for next session: Phase 0 Figma rebuild can start with no active technical blocker.
-- Preserved cross-machine continuity and session-state discipline before push.
+- Added `## Pre-Commit Checklist` to `CLAUDE.md` and `AGENTS.md`: ordered numbered list with mandatory steps and conditional trigger table — replaces rules scattered across 4 files.
+- Added `docs/design-system-rules.md`: complete codebase-derived design system spec for Phase 0 Figma rebuild (all tokens, component inventory, dark mode, Figma naming convention, design principles).
 - Maintained release version at `1.9.86` (docs-only push; no version bump).
 
 ## 2) Core Workflows
