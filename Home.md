@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-13
-Version synced with `manifest.json`: **1.9.71**
+Version synced with `manifest.json`: **1.9.82**
 
 ## 1) Product Overview
 
@@ -18,13 +18,15 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Regenerated **Settings → Help & FAQ** in plain user language from `docs/help-user-guide.md` and kept source-of-truth parity.
-- Expanded `test:docs-policy` to a tiered, repo-wide docs gate:
-  - `user_facing_strict` docs block unshipped feature wording
-  - `internal_planning_allowed` docs may reference roadmap/planned work
-- Enabled JS-only type-check gate (`check:types`) with `jsconfig.json` and integrated it into `npm run check`.
-- Added missing `theme-contract` unit test coverage and kept release checks green across quality, integration, stability, performance, and visual parity.
-- Baseline advanced to `1.9.71`.
+- Completed pre-release quality hardening and synchronized release baseline to `1.9.82`.
+- Refactored service worker into focused modules with behavior parity:
+  - runtime, queue state, nudges alarm, context menu, omnibox, command, lifecycle, and message routing managers.
+- Improved popup UX to single-surface error feedback:
+  - toast-only errors, duplicate suppression, and no stacked duplicate error messages.
+- Calibrated History and URL Library UX:
+  - stable card diagnostics layout, sharper width-priority thumbnails, modal focus trap + focus return, and tab keyboard/accessibility contracts.
+- Expanded docs-policy guardrails:
+  - tiered user-facing/internal doc classes plus required shipped-feature help coverage checks.
 
 ## 2) Core Workflows
 
