@@ -18,14 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Finalized screenshot storage guardrails with explicit retention policy:
-  - added/registered ADR `0013` for oldest-first auto-purge and storage safety behavior.
-- Hardened screenshot persistence internals:
-  - screenshot metadata and storage policy paths were aligned across shared constants/settings/types and screenshot repository flow.
-- Improved thumbnail reliability and test coverage:
-  - added dedicated thumbnail behavior tests and updated History thumbnail pipeline helpers.
-- Synced architecture/UI handoff/docs policy references to the current storage/thumbnail baseline.
-- Maintained release version at `1.9.86` (no version bump in this push).
+- Completed docs housekeeping pass across maintainer and workflow guidance (`AGENTS.md`, `CLAUDE.md`, `SESSION.md`, `WORKFLOW.md`).
+- Added cross-machine workflow and handoff references for multi-device development continuity.
+- Added a design overhaul master planning package (`docs/design-overhaul-master-plan-2026-03-13.md`) with supporting visual-system/audit docs.
+- Updated roadmap and handoff architecture docs to align with current design uplift direction.
+- Maintained release version at `1.9.86` (docs-only push; no version bump).
 
 ## 2) Core Workflows
 
