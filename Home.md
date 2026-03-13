@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-13
-Version synced with `manifest.json`: **1.9.82**
+Version synced with `manifest.json`: **1.9.86**
 
 ## 1) Product Overview
 
@@ -18,15 +18,13 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Completed pre-release quality hardening and synchronized release baseline to `1.9.82`.
-- Refactored service worker into focused modules with behavior parity:
-  - runtime, queue state, nudges alarm, context menu, omnibox, command, lifecycle, and message routing managers.
-- Improved popup UX to single-surface error feedback:
-  - toast-only errors, duplicate suppression, and no stacked duplicate error messages.
-- Calibrated History and URL Library UX:
-  - stable card diagnostics layout, sharper width-priority thumbnails, modal focus trap + focus return, and tab keyboard/accessibility contracts.
-- Expanded docs-policy guardrails:
-  - tiered user-facing/internal doc classes plus required shipped-feature help coverage checks.
+- Synchronized release baseline to `1.9.86`.
+- Added premium History Domain combobox filtering:
+  - dropdown shows captured domains with per-domain screenshot counts,
+  - supports keyboard selection (`ArrowUp/ArrowDown` + `Enter`) and click selection.
+- Domain suggestion selection now applies exact-domain filtering to the screenshot card grid.
+- Added clear icon behavior to reset History domain filter quickly without resetting other filters.
+- Synced help/QA docs and visual baseline for the updated History filter UX.
 
 ## 2) Core Workflows
 
