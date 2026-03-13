@@ -18,8 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added `## Pre-Commit Checklist` to `CLAUDE.md` and `AGENTS.md`: ordered numbered list with mandatory steps and conditional trigger table — replaces rules scattered across 4 files.
-- Added `docs/design-system-rules.md`: complete codebase-derived design system spec for Phase 0 Figma rebuild (all tokens, component inventory, dark mode, Figma naming convention, design principles).
+- Updated `SESSION.md` with current Figma unblock validation for Phase 0 start.
+- Recorded active blocker state: Figma MCP still blocked by `View` seat + starter plan call limits.
+- Preserved strict stop rule from implementation plan: no 0-A-1 design mutations until permission/capacity checks pass.
+- Captured exact next action for next session: upgrade to Professional + Full seat and rerun MCP read-capacity checks.
 - Maintained release version at `1.9.86` (docs-only push; no version bump).
 
 ## 2) Core Workflows
