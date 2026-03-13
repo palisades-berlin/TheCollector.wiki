@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-12
-Version synced with `manifest.json`: **1.9.68**
+Last updated: 2026-03-13
+Version synced with `manifest.json`: **1.9.71**
 
 ## 1) Product Overview
 
@@ -18,11 +18,13 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added canonical vulnerability disclosure policy (`SECURITY.md`) and linked it from README + CONTRIBUTING.
-- Added README trust badges (CI, coverage gate, MIT license) and clarified permission rationale for `contextMenus` + `alarms`.
-- Added shared JSDoc typedef baseline (`src/shared/types.js`) and applied references across service-worker, URL repo, and URL state boundaries.
-- Added unit guard test for gap-remediation contracts to prevent doc/security/typing drift in future cycles.
-- Baseline advanced to `1.9.68`.
+- Regenerated **Settings → Help & FAQ** in plain user language from `docs/help-user-guide.md` and kept source-of-truth parity.
+- Expanded `test:docs-policy` to a tiered, repo-wide docs gate:
+  - `user_facing_strict` docs block unshipped feature wording
+  - `internal_planning_allowed` docs may reference roadmap/planned work
+- Enabled JS-only type-check gate (`check:types`) with `jsconfig.json` and integrated it into `npm run check`.
+- Added missing `theme-contract` unit test coverage and kept release checks green across quality, integration, stability, performance, and visual parity.
+- Baseline advanced to `1.9.71`.
 
 ## 2) Core Workflows
 
@@ -50,6 +52,7 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 ### Options
 - Defaults, permissions, capability tier selection
 - Save status + permission rationale UX
+- Help & FAQ mirrors `docs/help-user-guide.md` as the canonical user-facing documentation source
 
 ## 3) Architecture Deep Dive
 
@@ -96,6 +99,7 @@ CI quality model (blocking):
 Key scripts (repo):
 - `npm run test:unit`
 - `npm run test:docs-policy`
+- `npm run check:types`
 - `npm run test:coverage`
 - `npm run test:integration`
 - `npm run test:security-policy`
