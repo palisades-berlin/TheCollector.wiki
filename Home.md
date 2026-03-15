@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.97.1**
+Version synced with `manifest.json`: **1.9.97.2**
 
 ## 1) Product Overview
 
@@ -18,10 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added machine-readable HTML comment markers (`<!-- ...:START/END -->`) to critical policy/session sections in `CLAUDE.md`, `AGENTS.md`, `docs/project-ruleset.md`, and `SESSION.md`.
-- Preserved human-readable maintainer guidance while enabling more reliable AI section extraction and synchronization workflows.
-- Version synchronized to `1.9.97.1` across manifest, package, maintainer docs, and changelog.
-
+- Added project-wide marker governance via `docs/marker-sync-contract.md` (allowed IDs, required marker presence, canonical/mirror mappings).
+- Added strict marker sync checker (`scripts/check-marker-sync.mjs`) and wired it into `npm run test:docs-policy` so drift fails locally and in CI.
+- Standardized machine-readable marker blocks across governance-critical docs and added `tests/marker-sync.test.mjs` for parser/sync validation.
+- Version synchronized to `1.9.97.2` across manifest, package, maintainer docs, and changelog.
 ## 2) Core Workflows
 
 ### Capture
