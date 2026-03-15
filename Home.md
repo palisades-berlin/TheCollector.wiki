@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.88**
+Version synced with `manifest.json`: **1.9.89**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Stabilized CI visual parity gate with measured tolerance adjustment for `history-loading.png` (`4700` → `4800`) based on latest GitHub macOS runner diff evidence (`4720`).
+- Clarified README coverage trust-signal wording: badge now explicitly communicates threshold semantics (`Coverage Gate ≥90% lines`) and avoids implying live measured coverage.
 - Synchronized visual exception governance docs to match shipped gate values (`docs/visual-exception-register.md`, `docs/todo-list.md`).
 - Fixed markdown format gate drift by normalizing affected maintainer/design docs through Prettier.
 - Updated session handoff with current CI triage status and next actions.
-- Baseline advanced to `1.9.88`.
+- Baseline advanced to `1.9.89`.
 
 ## 2) Core Workflows
 
