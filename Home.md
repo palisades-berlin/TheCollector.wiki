@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.97.2**
+Version synced with `manifest.json`: **1.9.97.3**
 
 ## 1) Product Overview
 
@@ -18,10 +18,10 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added project-wide marker governance via `docs/marker-sync-contract.md` (allowed IDs, required marker presence, canonical/mirror mappings).
-- Added strict marker sync checker (`scripts/check-marker-sync.mjs`) and wired it into `npm run test:docs-policy` so drift fails locally and in CI.
-- Standardized machine-readable marker blocks across governance-critical docs and added `tests/marker-sync.test.mjs` for parser/sync validation.
-- Version synchronized to `1.9.97.2` across manifest, package, maintainer docs, and changelog.
+- Resolved workflow policy drift: session-end guidance now aligns with requested commit/push governance (no contradictory push rule).
+- Removed stale hardcoded AI date context from maintainer docs to prevent temporal drift in automated reasoning.
+- Hardened marker governance by moving machine contract data to `docs/marker-sync-contract.json` and updating marker sync tooling/tests accordingly.
+- Version synchronized to `1.9.97.3` across manifest, package, maintainer docs, and changelog.
 ## 2) Core Workflows
 
 ### Capture
