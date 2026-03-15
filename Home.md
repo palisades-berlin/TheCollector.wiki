@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.91**
+Version synced with `manifest.json`: **1.9.92**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Switched project license model from MIT to PolyForm Noncommercial 1.0.0.
-- Updated repository `LICENSE` content to PolyForm Noncommercial 1.0.0 with required notice.
-- Updated package and README license metadata/badge/text to match non-commercial licensing.
-- Documented license-model switch in changelog/session handoff and kept docs policy gates green.
-- Baseline advanced to `1.9.91`.
+- Fixed red CI regression after license switch by hardening `gap-remediation-contract` badge assertions.
+- Replaced brittle exact badge-string checks with semantic pattern checks for coverage/license badges.
+- Added explicit guards for PolyForm project-license line in README and PolyForm header in LICENSE.
+- Verified local gates (`test:unit`, `test:docs-policy`, `format:check`) before push.
+- Baseline advanced to `1.9.92`.
 
 ## 2) Core Workflows
 
