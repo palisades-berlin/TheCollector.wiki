@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.89**
+Version synced with `manifest.json`: **1.9.90**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Clarified README coverage trust-signal wording: badge now explicitly communicates threshold semantics (`Coverage Gate ≥90% lines`) and avoids implying live measured coverage.
-- Synchronized visual exception governance docs to match shipped gate values (`docs/visual-exception-register.md`, `docs/todo-list.md`).
-- Fixed markdown format gate drift by normalizing affected maintainer/design docs through Prettier.
-- Updated session handoff with current CI triage status and next actions.
-- Baseline advanced to `1.9.89`.
+- Added explicit project attribution note across maintainer-facing docs and rulesets.
+- Standardized attribution wording to `Implemented with Codex AI, Claude, Perplexity assistance and my fantasy.`
+- Updated core workflow/ruleset docs (`AGENTS.md`, `CLAUDE.md`, `WORKFLOW.md`, `docs/project-ruleset.md`, `docs/dev-workflow.md`, `CONTRIBUTING.md`, `SESSION.md`).
+- Refreshed README to include the same attribution note and kept docs-policy gates green.
+- Baseline advanced to `1.9.90`.
 
 ## 2) Core Workflows
 
