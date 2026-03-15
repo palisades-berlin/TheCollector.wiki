@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.95.0**
+Version synced with `manifest.json`: **1.9.96.1**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Hardened GitHub Actions runtime compatibility by upgrading core actions to current majors (`checkout@v6`, `setup-node@v6`, `cache@v5`, `upload-artifact@v7`).
-- Upgraded CodeQL workflow actions from `github/codeql-action@v3` to `@v4` (`init` + `analyze`) to remove deprecation-path warnings.
-- Version synchronized to `1.9.95.0` across manifest, package, maintainer docs, and changelog.
-- Full local gate bundle (`npm run check`) passed after the workflow update.
-- Release flow remains unchanged: package via `./scripts/package-release.sh`, publish via `MANUAL_SMOKE_ATTEST=pass ./scripts/publish-release-with-asset.sh`.
+- Added local-safe version policy script path: `npm run test:version-policy:local` (uses `VERSION_POLICY_BASE_SHA=HEAD`).
+- Updated maintainer workflow docs/checklists to use `test:version-policy:local` for pre-commit validation.
+- Pushed previously local commits (`1.9.95.1` + `1.9.96.0`) so GitHub reflects local machine state.
+- Fixed CI quality failure by formatting `SESSION.md` for `prettier --check` compatibility.
+- Version synchronized to `1.9.96.1` across manifest, package, maintainer docs, and changelog.
 
 ## 2) Core Workflows
 
