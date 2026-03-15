@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.92**
+Version synced with `manifest.json`: **1.9.92.0**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Fixed red CI regression after license switch by hardening `gap-remediation-contract` badge assertions.
-- Replaced brittle exact badge-string checks with semantic pattern checks for coverage/license badges.
-- Added explicit guards for PolyForm project-license line in README and PolyForm header in LICENSE.
-- Verified local gates (`test:unit`, `test:docs-policy`, `format:check`) before push.
-- Baseline advanced to `1.9.92`.
+- Migrated repository versioning policy from three-part to four-part `X.Y.Z.W` with baseline `1.9.92.0`.
+- Added canonical ADR for versioning policy (`ADR 0014`) and migrated maintainer/ruleset/workflow docs to the new scheme.
+- Added CI/local `test:version-policy` gate enforcing lockstep format, changelog/tag validation, and bump-rule classification.
+- Hardened release scripts to require explicit `X.Y.Z.W` versions and `vX.Y.Z.W` exact tags.
+- Historical three-part changelog entries were intentionally preserved; active and future releases now use four-part versions.
 
 ## 2) Core Workflows
 
