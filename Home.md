@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.90**
+Version synced with `manifest.json`: **1.9.91**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added explicit project attribution note across maintainer-facing docs and rulesets.
-- Standardized attribution wording to `Implemented with Codex AI, Claude, Perplexity assistance and my fantasy.`
-- Updated core workflow/ruleset docs (`AGENTS.md`, `CLAUDE.md`, `WORKFLOW.md`, `docs/project-ruleset.md`, `docs/dev-workflow.md`, `CONTRIBUTING.md`, `SESSION.md`).
-- Refreshed README to include the same attribution note and kept docs-policy gates green.
-- Baseline advanced to `1.9.90`.
+- Switched project license model from MIT to PolyForm Noncommercial 1.0.0.
+- Updated repository `LICENSE` content to PolyForm Noncommercial 1.0.0 with required notice.
+- Updated package and README license metadata/badge/text to match non-commercial licensing.
+- Documented license-model switch in changelog/session handoff and kept docs policy gates green.
+- Baseline advanced to `1.9.91`.
 
 ## 2) Core Workflows
 
