@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.92.0**
+Version synced with `manifest.json`: **1.9.93.0**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Migrated repository versioning policy from three-part to four-part `X.Y.Z.W` with baseline `1.9.92.0`.
-- Added canonical ADR for versioning policy (`ADR 0014`) and migrated maintainer/ruleset/workflow docs to the new scheme.
-- Added CI/local `test:version-policy` gate enforcing lockstep format, changelog/tag validation, and bump-rule classification.
-- Hardened release scripts to require explicit `X.Y.Z.W` versions and `vX.Y.Z.W` exact tags.
-- Historical three-part changelog entries were intentionally preserved; active and future releases now use four-part versions.
+- Hardened GitHub Actions runtime compatibility by forcing JavaScript actions to run on Node 24 in CI, CodeQL, and Release Assets workflows.
+- This preemptively addresses GitHub’s Node 20 actions-runtime deprecation path and reduces risk of sudden CI breakage.
+- Version synchronized to `1.9.93.0` across manifest, package, maintainer docs, and changelog.
+- Full local gate bundle (`npm run check`) passed after the workflow update.
+- Release flow remains unchanged: package via `./scripts/package-release.sh`, publish via `MANUAL_SMOKE_ATTEST=pass ./scripts/publish-release-with-asset.sh`.
 
 ## 2) Core Workflows
 
