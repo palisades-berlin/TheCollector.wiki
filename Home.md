@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.94.0**
+Version synced with `manifest.json`: **1.9.95.0**
 
 ## 1) Product Overview
 
@@ -19,8 +19,8 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 ## Top Changes (Latest Push)
 
 - Hardened GitHub Actions runtime compatibility by upgrading core actions to current majors (`checkout@v6`, `setup-node@v6`, `cache@v5`, `upload-artifact@v7`).
-- Retained explicit JavaScript-actions Node24 runtime opt-in (`FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'`) across CI, CodeQL, and Release Assets workflows.
-- Version synchronized to `1.9.94.0` across manifest, package, maintainer docs, and changelog.
+- Upgraded CodeQL workflow actions from `github/codeql-action@v3` to `@v4` (`init` + `analyze`) to remove deprecation-path warnings.
+- Version synchronized to `1.9.95.0` across manifest, package, maintainer docs, and changelog.
 - Full local gate bundle (`npm run check`) passed after the workflow update.
 - Release flow remains unchanged: package via `./scripts/package-release.sh`, publish via `MANUAL_SMOKE_ATTEST=pass ./scripts/publish-release-with-asset.sh`.
 
