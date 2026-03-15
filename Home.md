@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-15
-Version synced with `manifest.json`: **1.9.96.1**
+Version synced with `manifest.json`: **1.9.97.0**
 
 ## 1) Product Overview
 
@@ -18,11 +18,11 @@ Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 
 ## Top Changes (Latest Push)
 
-- Added local-safe version policy script path: `npm run test:version-policy:local` (uses `VERSION_POLICY_BASE_SHA=HEAD`).
-- Updated maintainer workflow docs/checklists to use `test:version-policy:local` for pre-commit validation.
-- Pushed previously local commits (`1.9.95.1` + `1.9.96.0`) so GitHub reflects local machine state.
-- Fixed CI quality failure by formatting `SESSION.md` for `prettier --check` compatibility.
-- Version synchronized to `1.9.96.1` across manifest, package, maintainer docs, and changelog.
+- Added dedicated `npm run format:session` (`prettier --write SESSION.md`) to eliminate recurring `SESSION.md` format-gate issues.
+- Wired `format:session` into CI quality flow and local `npm run check` before `format:check`.
+- Updated maintainer checklists (`AGENTS.md`, `CLAUDE.md`, `docs/dev-workflow.md`) to require `format:session` in pre-commit flow.
+- Moved `README.md` `## Behind the Build` section to a prominent top-level position near Overview/help.
+- Version synchronized to `1.9.97.0` across manifest, package, maintainer docs, and changelog.
 
 ## 2) Core Workflows
 
