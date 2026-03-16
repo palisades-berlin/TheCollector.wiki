@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-16
-Version synced with `manifest.json`: **1.9.97.6**
+Version synced with `manifest.json`: **1.9.97.8**
 
 ## 1) Product Overview
 
@@ -19,8 +19,9 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Added missing `alarms` justification to `docs/chrome-web-store-permissions.md` (periodic revisit-nudge check, local service worker only).
-- Version synchronized to `1.9.97.6` across manifest, package, maintainer docs, and changelog.
+- Added `PRIVACY.md` as a user-facing privacy statement consolidating local-only/no-tracking policy points.
+- Linked `PRIVACY.md` in repo governance documentation (`README.md`).
+- Version synchronized to `1.9.97.8` across manifest, package, changelog, and maintainer docs.
 ## 2) Core Workflows
 
 ### Capture
