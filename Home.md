@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-16
-Version synced with `manifest.json`: **1.9.97.4**
+Version synced with `manifest.json`: **1.9.97.5**
 
 ## 1) Product Overview
 
@@ -15,14 +15,13 @@ Core product principles:
 - Fast, reliable workflow for frequent web collectors
 
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
+Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
 ## Top Changes (Latest Push)
 
-- Added machine-readable behavioral/tool-routing marker coverage to maintainer/session docs and marker contract policy.
-- Synced canonical `OPENING_PROMPT` content from `SESSION.md` into `WORKFLOW.md` to eliminate marker drift.
-- Prepared Chrome Web Store submission release flow with required attestation-ready docs/session alignment.
-- Verified release governance checks are wired through `npm run test:docs-policy` marker-sync enforcement.
-- Version synchronized to `1.9.97.4` across manifest, package, maintainer docs, and changelog.
+- Added readable store CTA with canonical label: `Install THE Collector (Chrome Web Store)`.
+- Included local `SESSION.md` governance/CWS handoff updates in this docs-only release cycle.
+- Version synchronized to `1.9.97.5` across manifest, package, maintainer docs, and changelog.
 ## 2) Core Workflows
 
 ### Capture
