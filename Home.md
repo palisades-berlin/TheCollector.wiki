@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-16
-Version synced with `manifest.json`: **1.9.97.5**
+Version synced with `manifest.json`: **1.9.97.6**
 
 ## 1) Product Overview
 
@@ -19,9 +19,8 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Added readable store CTA with canonical label: `Install THE Collector (Chrome Web Store)`.
-- Included local `SESSION.md` governance/CWS handoff updates in this docs-only release cycle.
-- Version synchronized to `1.9.97.5` across manifest, package, maintainer docs, and changelog.
+- Added missing `alarms` justification to `docs/chrome-web-store-permissions.md` (periodic revisit-nudge check, local service worker only).
+- Version synchronized to `1.9.97.6` across manifest, package, maintainer docs, and changelog.
 ## 2) Core Workflows
 
 ### Capture
