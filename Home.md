@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-18
-Version synced with `manifest.json`: **1.9.97.12**
+Version synced with `manifest.json`: **1.9.97.13**
 
 ## 1) Product Overview
 
@@ -19,11 +19,10 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- ADR 0015: Penpot replaces Figma as design source of truth; Figma file archived.
-- DS 2.0 Phase 0-A complete: color library reorganised (59 tokens, glass surfaces, dark mode set); border radius updated xs=5/sm=10/md=14; typography tracking and filter-label added.
-- `docs/ui-handoff.md` migrated to Penpot (URL/keys, 7-board index).
-- `docs/dev-workflow.md` marker-sync updated to Penpot references.
-- Version synchronized to `1.9.97.12`.
+- DS 2.0 Phase 0-B complete: 5 header boards in Penpot (Screenshots, URL Library, Preview, Popup, Settings).
+- DS 2.0 Phase 0-C complete: 5 command-bar boards (URL Library & Screenshots cmd bars, tab bar, selection bar x2 states, URL Library filters).
+- All DS 2.0 Penpot boards: dark bg + glass surface fill applied; all exports verified visually.
+- Version synchronized to `1.9.97.13`.
 
 ## 2) Core Workflows
 
