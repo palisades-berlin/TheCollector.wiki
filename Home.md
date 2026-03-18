@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-18
-Version synced with `manifest.json`: **1.9.97.13**
+Version synced with `manifest.json`: **1.9.97.14**
 
 ## 1) Product Overview
 
@@ -19,10 +19,10 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- DS 2.0 Phase 0-B complete: 5 header boards in Penpot (Screenshots, URL Library, Preview, Popup, Settings).
-- DS 2.0 Phase 0-C complete: 5 command-bar boards (URL Library & Screenshots cmd bars, tab bar, selection bar x2 states, URL Library filters).
-- All DS 2.0 Penpot boards: dark bg + glass surface fill applied; all exports verified visually.
-- Version synchronized to `1.9.97.13`.
+- DS 2.0 Phase 0-A/B/C progress documented across roadmap, master plan, and ui-handoff (status columns added).
+- Roadmap Persisted Progress Baseline updated with DS 2.0 design phase items (items 12-15).
+- ui-handoff.md Penpot Page Index restructured: active DS 2.0 pages + Figma Import Baseline reference.
+- Version synchronized to `1.9.97.14`.
 
 ## 2) Core Workflows
 
