@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-18
-Version synced with `manifest.json`: **1.9.97.11**
+Version synced with `manifest.json`: **1.9.97.12**
 
 ## 1) Product Overview
 
@@ -19,12 +19,12 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Added `PRIVACY.md` as a user-facing privacy statement consolidating local-only/no-tracking policy points.
-- Linked `PRIVACY.md` in repo governance documentation (`README.md`).
-- Added `CODEX.md` as the Codex-only working memory handoff for durable repo knowledge.
-- Refined `CODEX.md` with living-memory and output-discipline rules for future Codex sessions.
-- Synced Codex opening prompt / workflow references to include `CODEX.md`.
-- Version synchronized to `1.9.97.11` across manifest, package, changelog, and maintainer docs.
+- ADR 0015: Penpot replaces Figma as design source of truth; Figma file archived.
+- DS 2.0 Phase 0-A complete: color library reorganised (59 tokens, glass surfaces, dark mode set); border radius updated xs=5/sm=10/md=14; typography tracking and filter-label added.
+- `docs/ui-handoff.md` migrated to Penpot (URL/keys, 7-board index).
+- `docs/dev-workflow.md` marker-sync updated to Penpot references.
+- Version synchronized to `1.9.97.12`.
+
 ## 2) Core Workflows
 
 ### Capture
@@ -71,16 +71,16 @@ Architecture reference: `docs/architecture.md`
 
 ## 4) UX/UI Source of Truth
 
-Figma is the single source of truth for UX/UI:
+Penpot is the single source of truth for UX/UI (ADR 0015 — Figma archived):
 - File: **THECollector - UI Kit & Screens**
-- URL: [Figma Source](https://www.figma.com/design/sECUN6qSqUygWoG7PhC548/THECollector---UI-Kit---Screens?t=UVQ55HTnnPvLrqyo-0)
-- File key: `sECUN6qSqUygWoG7PhC548`
-- Active handoff node: `19:2`
+- URL: [Penpot Source](https://design.penpot.app/#/workspace?team-id=11d3899e-e3cc-80db-8007-bb5a8fa6ade5&file-id=b19dd3d3-9135-8056-8007-bb5e7d6eb5d4&page-id=b19dd3d3-9135-8056-8007-bb5e7d6eb5d5)
+- File key: `b19dd3d3-9135-8056-8007-bb5e7d6eb5d4`
+- Archived Figma file key: `sECUN6qSqUygWoG7PhC548` (reference only)
 
 Implementation contract:
 - Shared tokens/primitives in `src/shared/ui.css`
 - Surface aliases in popup/history/options/preview CSS
-- Auto Layout/variants and visual parity aligned to Figma mapping in `docs/ui-handoff.md`
+- Components and visual parity aligned to Penpot mapping in `docs/ui-handoff.md`
 
 ## 5) Quality & Release Gates
 
@@ -92,7 +92,7 @@ CI quality model (blocking):
 - Integration tests (cross-context message flow)
 - Stability tests (concurrency/soak)
 - Performance gate (popup readiness budget)
-- UX/UI calibration gate (Figma contract + visual parity snapshots)
+- UX/UI calibration gate (Penpot contract + visual parity snapshots)
 - Release packaging gate + release ZIP artifact upload automation
 
 Key scripts (repo):
@@ -172,7 +172,7 @@ Developer onboarding and release packaging:
 ## 10) Glossary / FAQ
 
 - **Visual parity**: Playwright snapshot checks against approved baselines.
-- **Handoff node**: Figma node used as active delivery authority.
+- **Handoff node**: Penpot board/page used as active delivery authority (formerly Figma node; see ADR 0015).
 - **Hide-only gating**: gated features are not shown at all for lower tiers.
 - **Local-only**: feature paths must not call external hosts.
 
@@ -189,7 +189,7 @@ Developer onboarding and release packaging:
 |---|---|
 | Product overview + top changes | `README.md` |
 | Architecture deep dive | `docs/architecture.md` |
-| UX/UI source of truth + Figma mapping | `docs/ui-handoff.md` |
+| UX/UI source of truth + Penpot mapping | `docs/ui-handoff.md` |
 | QA findings + calibration context | `docs/ui-qa-audit.md` |
 | Quality/release workflow and CI policy | `docs/dev-workflow.md` |
 | Governance standards and contribution policy | `CONTRIBUTING.md`, `.github/CODEOWNERS`, `docs/adr/*` |
@@ -203,4 +203,4 @@ Developer onboarding and release packaging:
 - [ ] Top changes section reflects latest release highlights
 - [ ] Roadmap summary reflects latest approved roadmap state
 - [ ] CI and quality gates reflect current `.github/workflows/ci.yml`
-- [ ] Figma URL/key/node references remain unchanged or are updated consistently
+- [ ] Penpot URL/key references remain unchanged or are updated consistently
