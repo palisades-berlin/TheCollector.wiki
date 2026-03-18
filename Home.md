@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-18
-Version synced with `manifest.json`: **1.9.97.10**
+Version synced with `manifest.json`: **1.9.97.11**
 
 ## 1) Product Overview
 
@@ -23,7 +23,8 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 - Linked `PRIVACY.md` in repo governance documentation (`README.md`).
 - Added `CODEX.md` as the Codex-only working memory handoff for durable repo knowledge.
 - Refined `CODEX.md` with living-memory and output-discipline rules for future Codex sessions.
-- Version synchronized to `1.9.97.10` across manifest, package, changelog, and maintainer docs.
+- Synced Codex opening prompt / workflow references to include `CODEX.md`.
+- Version synchronized to `1.9.97.11` across manifest, package, changelog, and maintainer docs.
 ## 2) Core Workflows
 
 ### Capture
@@ -162,6 +163,7 @@ Persisted progress baseline:
 Developer onboarding and release packaging:
 - Install, local checks, smoke/visual runs: `docs/dev-workflow.md`
 - Architecture context: `docs/architecture.md`
+- Codex opening prompt includes `CODEX.md` alongside `AGENTS.md` and `SESSION.md`
 - UI handoff contract: `docs/ui-handoff.md`
 - Permissions/store copy: `docs/chrome-web-store-permissions.md`
 - Changelog discipline: `CHANGELOG.md`
