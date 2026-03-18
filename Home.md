@@ -17,13 +17,7 @@ Core product principles:
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
-## Top Changes (Latest Push)
-
-- DS 2.0 Phase 0-D (partial): new Penpot page "DS 2.0 — Cards & Rows" — boards 0-D-1 (resting), 0-D-2 (hover), 0-D-3 (selected), 0-D-4 (URL Library density rows), 0-D-5 (empty states, rendering fix pending).
-- Master plan Phase 0-D-1–4 marked ✅; 0-D-5 ⚠️.
-- Version synchronized to `1.9.97.15`.
-
-## 2) Core Workflows
+## Top Changes (Latest Push)- Penpot MCP start instructions added to AGENTS.md, CLAUDE.md, CODEX.md, and WORKFLOW.md.- All AI context files now gate on MCP availability before Penpot operations.- Comprehensive Figma-to-Penpot policy audit across all .md files (ADR 0015 enforcement).- DS 2.0 Phase 0-B/C complete in Penpot; 0-D-1 through 0-D-4 done.## 2) Core Workflows
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
