@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.97.16**
+Version synced with `manifest.json`: **1.9.97.17**
 
 ## 1) Product Overview
 
@@ -17,7 +17,7 @@ Core product principles:
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
-## Top Changes (Latest Push)- DS 2.0 Phase 0-E complete: new Penpot page "DS 2.0 — Tier Density" with 3 boards — Basic (44px), Pro (40px), Ultra (36px).- Each board has URL Library row demo + accent tint strip + stagger flag + token spec panel.- docs/design-overhaul-master-plan, ui-handoff.md, roadmap, SESSION all updated for Phase 0-E ✅.- Version bump: docs-only w-bump 1.9.97.15 → 1.9.97.16.## 2) Core Workflows
+## Top Changes (Latest Push)- DS 2.0 Phase 0-F complete: full Phase 0 review and approval gate passed; sign-off recorded.- All 5 Phase 0 Penpot pages verified (Component Library, Headers, Command Bars, Cards & Rows, Tier Density).- Spec compliance confirmed: glass fills, nav active pill, tier height annotations, stagger signals.- Phase 0 fully complete. Phase 1 Quick Wins code work ready to begin (Codex).## 2) Core Workflows
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
