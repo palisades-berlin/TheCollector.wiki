@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.97.17**
+Version synced with `manifest.json`: **1.9.97.18**
 
 ## 1) Product Overview
 
@@ -17,7 +17,7 @@ Core product principles:
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
-## Top Changes (Latest Push)- DS 2.0 Phase 0-F complete: full Phase 0 review and approval gate passed; sign-off recorded.- All 5 Phase 0 Penpot pages verified (Component Library, Headers, Command Bars, Cards & Rows, Tier Density).- Spec compliance confirmed: glass fills, nav active pill, tier height annotations, stagger signals.- Phase 0 fully complete. Phase 1 Quick Wins code work ready to begin (Codex).## 2) Core Workflows
+## Top Changes (Latest Push)- Housekeeping: CODEX.md version corrected from stale 1.9.97.14 → 1.9.97.18.- design-overhaul-master-plan _Last updated_ line updated to reflect Phase 0 fully complete.- WORKFLOW.md: Penpot plugin connect steps and Codex Desktop MCP config note (~/.codex/config.toml) added.- Phase 0 complete ✅. Phase 1 code (Codex) standing by.## 2) Core Workflows
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
