@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.97.19**
+Version synced with `manifest.json`: **1.9.97.21**
 
 ## 1) Product Overview
 
@@ -19,13 +19,11 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Full housekeeping audit: omissions, contradictions, and Figma→Penpot residue cleaned across all root `.md` and `docs/`.
-- Created `docs/codex-prompt-help-faq-regeneration.md` (Help & FAQ HTML regeneration procedure — was referenced 4× but missing).
-- `docs/project-ruleset.md`: Rule 4 JSDoc correction; Rule 5 + phase-gate Rule 13 added; CLAUDE.md/AGENTS.md pre-commit checklist updated to match.
-- `docs/architecture.md`: `non-fatal.js` annotated as removed; visual regression threshold description corrected.
-- `CODEX.md`: Current Sprint section added with Phase 1 scope and two pre-tasks.
-- Test suite: 30 tests cross-referenced; T-3 visual threshold description fixed.
-- Phase 0 fully complete ✅. Phase 1 code (Codex) is the standing next task.## 2) Core Workflows
+- Housekeeping remediation cycle completed across docs/config governance surfaces (docs-only).
+- Figma-first UX/UI authority restored via ADR 0016; ADR 0015 remains historical only.
+- DS 2.0 design-phase current state reset to restart/pending under Figma in roadmap, master plan, handoff, and Codex memory.
+- Added `.github/PULL_REQUEST_TEMPLATE.md` and a marker-block sync helper to reduce documentation drift risk.
+- Contributor guidance and repo handoff docs now point to the active Figma source of truth.
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
@@ -71,11 +69,11 @@ Architecture reference: `docs/architecture.md`
 
 ## 4) UX/UI Source of Truth
 
-Penpot is the single source of truth for UX/UI (ADR 0015 — Figma archived):
+Figma is the single source of truth for UX/UI (ADR 0016 — supersedes ADR 0015):
 - File: **THECollector - UI Kit & Screens**
-- URL: [Penpot Source](https://design.penpot.app/#/workspace?team-id=11d3899e-e3cc-80db-8007-bb5a8fa6ade5&file-id=b19dd3d3-9135-8056-8007-bb5e7d6eb5d4&page-id=b19dd3d3-9135-8056-8007-bb5e7d6eb5d5)
-- File key: `b19dd3d3-9135-8056-8007-bb5e7d6eb5d4`
-- Archived Figma file key: `sECUN6qSqUygWoG7PhC548` (reference only)
+- URL: [Figma Source](https://www.figma.com/design/sECUN6qSqUygWoG7PhC548/THECollector---UI-Kit---Screens?t=UVQ55HTnnPvLrqyo-0)
+- File key: `sECUN6qSqUygWoG7PhC548`
+- Historical Penpot import IDs remain in repo docs as historical reference only
 
 Implementation contract:
 - Shared tokens/primitives in `src/shared/ui.css`
@@ -189,7 +187,7 @@ Developer onboarding and release packaging:
 |---|---|
 | Product overview + top changes | `README.md` |
 | Architecture deep dive | `docs/architecture.md` |
-| UX/UI source of truth + Penpot mapping | `docs/ui-handoff.md` |
+| UX/UI source of truth + historical mapping | `docs/ui-handoff.md` |
 | QA findings + calibration context | `docs/ui-qa-audit.md` |
 | Quality/release workflow and CI policy | `docs/dev-workflow.md` |
 | Governance standards and contribution policy | `CONTRIBUTING.md`, `.github/CODEOWNERS`, `docs/adr/*` |
