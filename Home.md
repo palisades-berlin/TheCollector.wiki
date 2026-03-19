@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.97.18**
+Version synced with `manifest.json`: **1.9.97.19**
 
 ## 1) Product Overview
 
@@ -17,7 +17,15 @@ Core product principles:
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
-## Top Changes (Latest Push)- Housekeeping: CODEX.md version corrected from stale 1.9.97.14 → 1.9.97.18.- design-overhaul-master-plan _Last updated_ line updated to reflect Phase 0 fully complete.- WORKFLOW.md: Penpot plugin connect steps and Codex Desktop MCP config note (~/.codex/config.toml) added.- Phase 0 complete ✅. Phase 1 code (Codex) standing by.## 2) Core Workflows
+## Top Changes (Latest Push)
+
+- Full housekeeping audit: omissions, contradictions, and Figma→Penpot residue cleaned across all root `.md` and `docs/`.
+- Created `docs/codex-prompt-help-faq-regeneration.md` (Help & FAQ HTML regeneration procedure — was referenced 4× but missing).
+- `docs/project-ruleset.md`: Rule 4 JSDoc correction; Rule 5 + phase-gate Rule 13 added; CLAUDE.md/AGENTS.md pre-commit checklist updated to match.
+- `docs/architecture.md`: `non-fatal.js` annotated as removed; visual regression threshold description corrected.
+- `CODEX.md`: Current Sprint section added with Phase 1 scope and two pre-tasks.
+- Test suite: 30 tests cross-referenced; T-3 visual threshold description fixed.
+- Phase 0 fully complete ✅. Phase 1 code (Codex) is the standing next task.## 2) Core Workflows
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
