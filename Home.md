@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
 Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.97.21**
+Version synced with `manifest.json`: **1.9.99.1**
 
 ## 1) Product Overview
 
@@ -19,11 +19,10 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Housekeeping remediation cycle completed across docs/config governance surfaces (docs-only).
-- Figma-first UX/UI authority restored via ADR 0016; ADR 0015 remains historical only.
-- DS 2.0 design-phase current state reset to restart/pending under Figma in roadmap, master plan, handoff, and Codex memory.
-- Added `.github/PULL_REQUEST_TEMPLATE.md` and a marker-block sync helper to reduce documentation drift risk.
-- Contributor guidance and repo handoff docs now point to the active Figma source of truth.
+- Docs-only housekeeping cleanup synced `CODEX.md`, corrected maintainer policy wording, and archived the repo assessment snapshot.
+- Maintainer workflow docs now treat `CODEX.md` as live handoff/current-state memory and include it in version-sync guidance.
+- Dark-premium UI and hierarchy baseline remain in place; Preview and URL Library control grouping is still current.
+- Legacy docs remain historical snapshots, not active authority.
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
@@ -73,12 +72,12 @@ Figma is the single source of truth for UX/UI (ADR 0016 — supersedes ADR 0015)
 - File: **THECollector - UI Kit & Screens**
 - URL: [Figma Source](https://www.figma.com/design/sECUN6qSqUygWoG7PhC548/THECollector---UI-Kit---Screens?t=UVQ55HTnnPvLrqyo-0)
 - File key: `sECUN6qSqUygWoG7PhC548`
-- Historical Penpot import IDs remain in repo docs as historical reference only
+- Historical imported node IDs remain in repo docs as historical reference only
 
 Implementation contract:
 - Shared tokens/primitives in `src/shared/ui.css`
 - Surface aliases in popup/history/options/preview CSS
-- Components and visual parity aligned to Penpot mapping in `docs/ui-handoff.md`
+- Components and visual parity aligned to Figma handoff in `docs/ui-handoff.md`
 
 ## 5) Quality & Release Gates
 
@@ -90,7 +89,7 @@ CI quality model (blocking):
 - Integration tests (cross-context message flow)
 - Stability tests (concurrency/soak)
 - Performance gate (popup readiness budget)
-- UX/UI calibration gate (Penpot contract + visual parity snapshots)
+- UX/UI calibration gate (Figma contract + visual parity snapshots)
 - Release packaging gate + release ZIP artifact upload automation
 
 Key scripts (repo):
@@ -170,7 +169,7 @@ Developer onboarding and release packaging:
 ## 10) Glossary / FAQ
 
 - **Visual parity**: Playwright snapshot checks against approved baselines.
-- **Handoff node**: Penpot board/page used as active delivery authority (formerly Figma node; see ADR 0015).
+- **Handoff node**: Figma board/page used as active delivery authority (see ADR 0016).
 - **Hide-only gating**: gated features are not shown at all for lower tiers.
 - **Local-only**: feature paths must not call external hosts.
 
