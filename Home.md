@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-18
-Version synced with `manifest.json`: **1.9.97.15**
+Last updated: 2026-03-19
+Version synced with `manifest.json`: **1.9.97.16**
 
 ## 1) Product Overview
 
@@ -17,7 +17,7 @@ Core product principles:
 Primary repo: [TheCollector](https://github.com/palisades-berlin/TheCollector)
 Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.google.com/detail/the-collector/dkpenkhnggcmkeegcboiagcicanonmpp)
 
-## Top Changes (Latest Push)- Penpot MCP start instructions added to AGENTS.md, CLAUDE.md, CODEX.md, and WORKFLOW.md.- All AI context files now gate on MCP availability before Penpot operations.- Comprehensive Figma-to-Penpot policy audit across all .md files (ADR 0015 enforcement).- DS 2.0 Phase 0-B/C complete in Penpot; 0-D-1 through 0-D-4 done.## 2) Core Workflows
+## Top Changes (Latest Push)- DS 2.0 Phase 0-E complete: new Penpot page "DS 2.0 — Tier Density" with 3 boards — Basic (44px), Pro (40px), Ultra (36px).- Each board has URL Library row demo + accent tint strip + stagger flag + token spec panel.- docs/design-overhaul-master-plan, ui-handoff.md, roadmap, SESSION all updated for Phase 0-E ✅.- Version bump: docs-only w-bump 1.9.97.15 → 1.9.97.16.## 2) Core Workflows
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
