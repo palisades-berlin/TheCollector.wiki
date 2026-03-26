@@ -1,7 +1,7 @@
 # THE Collector — Product + Engineering Wiki
 
-Last updated: 2026-03-19
-Version synced with `manifest.json`: **1.9.99.1**
+Last updated: 2026-03-26
+Version synced with `manifest.json`: **1.9.98.0**
 
 ## 1) Product Overview
 
@@ -19,10 +19,11 @@ Install: [Install THE Collector (Chrome Web Store)](https://chromewebstore.googl
 
 ## Top Changes (Latest Push)
 
-- Docs-only housekeeping cleanup synced `CODEX.md`, corrected maintainer policy wording, and archived the repo assessment snapshot.
-- Maintainer workflow docs now treat `CODEX.md` as live handoff/current-state memory and include it in version-sync guidance.
-- Dark-premium UI and hierarchy baseline remain in place; Preview and URL Library control grouping is still current.
-- Legacy docs remain historical snapshots, not active authority.
+- Synced the THECollector Notion hub current version line to `1.9.98.0` and refreshed the commit/push handoff docs.
+- Added the unknown-Notion-page rule to maintainer context and opening prompts so untracked Notion pages stop the workflow for confirmation.
+- All former `/docs` authority docs now live in Notion; only the runtime help guide and marker contract remain in repo.
+- Repo and wiki handoff docs now point to the Notion workspace as the single source of truth.
+- Current repo checkpoint is a docs-and-governance sync, not a release.
 
 ### Capture
 - Trigger from popup or shortcut (`Alt+Shift+P`)
@@ -185,14 +186,14 @@ Developer onboarding and release packaging:
 | Wiki section | Canonical source |
 |---|---|
 | Product overview + top changes | `README.md` |
-| Architecture deep dive | `docs/architecture.md` |
-| UX/UI source of truth + historical mapping | `docs/ui-handoff.md` |
-| QA findings + calibration context | `docs/ui-qa-audit.md` |
-| Quality/release workflow and CI policy | `docs/dev-workflow.md` |
-| Governance standards and contribution policy | `CONTRIBUTING.md`, `.github/CODEOWNERS`, `docs/adr/*` |
+| Architecture deep dive | Notion: [Architecture](https://www.notion.so/32fcb6782fcf81b5904ecb5322257386) |
+| UX/UI source of truth + historical mapping | Notion: [UI Handoff](https://www.notion.so/32fcb6782fcf811f904ddacb264806bd) |
+| QA findings + calibration context | Notion: [Design & UX](https://www.notion.so/32fcb6782fcf81878705f3fa30fd195e) |
+| Quality/release workflow and CI policy | Notion: [Developer Workflow](https://www.notion.so/32fcb6782fcf8117ac25e12e9ac76432) |
+| Governance standards and contribution policy | Notion: [Project Ruleset](https://www.notion.so/32fcb6782fcf813f93d6ed2aa1b8a6aa), [ADRs](https://www.notion.so/32fcb6782fcf81fd9b93da7d29c86084) |
 | Security and compliance controls | `scripts/check-security-policies.mjs`, `scripts/check-network-sinks.mjs`, `scripts/check-manifest-permissions.mjs` |
-| 2.0 strategy and execution roadmap | `docs/thecollector-2.0-90-day-roadmap.md` |
-| Permission rationale for store submission | `docs/chrome-web-store-permissions.md` |
+| 2.0 strategy and execution roadmap | Notion: [90-Day Roadmap](https://www.notion.so/32fcb6782fcf8111aafbe748a4c2a040) |
+| Permission rationale for store submission | Notion: [Chrome Web Store Permissions Justification](https://www.notion.so/32fcb6782fcf81d38318c5d80ace9612) |
 
 ## Update on Every Release
 
